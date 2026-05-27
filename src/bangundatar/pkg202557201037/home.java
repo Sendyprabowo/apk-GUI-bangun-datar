@@ -32,6 +32,12 @@ public class home extends javax.swing.JFrame {
         btnbulat = new javax.swing.JButton();
         btnkotak = new javax.swing.JButton();
         btnback = new javax.swing.JButton();
+        btnkerucut = new javax.swing.JButton();
+        btnkubus = new javax.swing.JButton();
+        btnprisma = new javax.swing.JButton();
+        btntabung = new javax.swing.JButton();
+        btnjajargenjang = new javax.swing.JButton();
+        btnbelahketupat = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("home");
@@ -64,11 +70,59 @@ public class home extends javax.swing.JFrame {
             }
         });
 
-        btnback.setText("back");
+        btnback.setText("exit");
         btnback.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnback.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 btnbackActionPerformed(evt);
+            }
+        });
+
+        btnkerucut.setText("kerucut");
+        btnkerucut.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnkerucut.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnkerucutActionPerformed(evt);
+            }
+        });
+
+        btnkubus.setText("kubus");
+        btnkubus.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnkubus.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnkubusActionPerformed(evt);
+            }
+        });
+
+        btnprisma.setText("prisma");
+        btnprisma.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnprisma.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnprismaActionPerformed(evt);
+            }
+        });
+
+        btntabung.setText("tabung");
+        btntabung.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btntabung.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btntabungActionPerformed(evt);
+            }
+        });
+
+        btnjajargenjang.setText("jajar genjang");
+        btnjajargenjang.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnjajargenjang.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnjajargenjangActionPerformed(evt);
+            }
+        });
+
+        btnbelahketupat.setText("belah ketupat");
+        btnbelahketupat.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnbelahketupat.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnbelahketupatActionPerformed(evt);
             }
         });
 
@@ -81,30 +135,55 @@ public class home extends javax.swing.JFrame {
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addComponent(jLabel1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                        .addGap(0, 148, Short.MAX_VALUE)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                                    .addComponent(btnkotak, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(btnbulat, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                    .addComponent(btnsegitiga, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addGap(144, 144, 144))
-                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
-                                .addComponent(btnback, javax.swing.GroupLayout.PREFERRED_SIZE, 56, javax.swing.GroupLayout.PREFERRED_SIZE)
-                                .addGap(21, 21, 21))))))
+                        .addGap(0, 317, Short.MAX_VALUE)
+                        .addComponent(btnback, javax.swing.GroupLayout.PREFERRED_SIZE, 56, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(21, 21, 21))))
+            .addGroup(layout.createSequentialGroup()
+                .addGap(29, 29, 29)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnbulat, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnkotak, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnsegitiga, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnkubus, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnprisma, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnkerucut, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(btnjajargenjang, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnbelahketupat, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btntabung, javax.swing.GroupLayout.PREFERRED_SIZE, 102, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(0, 0, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addGap(16, 16, 16)
-                .addComponent(jLabel1)
-                .addGap(28, 28, 28)
-                .addComponent(btnsegitiga, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addGap(11, 11, 11)
-                .addComponent(btnkotak, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(btnbulat, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 47, Short.MAX_VALUE)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(jLabel1)
+                        .addGap(33, 33, 33)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(btnsegitiga, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(btnkotak, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(btnbulat, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(btntabung, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(btnbelahketupat, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addComponent(btnjajargenjang, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(btnkerucut, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(btnprisma, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                        .addComponent(btnkubus, javax.swing.GroupLayout.PREFERRED_SIZE, 44, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 41, Short.MAX_VALUE)
                 .addComponent(btnback)
                 .addGap(17, 17, 17))
         );
@@ -115,6 +194,7 @@ public class home extends javax.swing.JFrame {
 
     private void btnbulatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnbulatActionPerformed
         // TODO add your handling code here:
+         new bulat().setVisible(true);
     }//GEN-LAST:event_btnbulatActionPerformed
 
     private void btnbackActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnbackActionPerformed
@@ -132,8 +212,38 @@ public class home extends javax.swing.JFrame {
 
     private void btnkotakActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnkotakActionPerformed
         // TODO add your handling code here:
-        
+         new kotak().setVisible(true);
     }//GEN-LAST:event_btnkotakActionPerformed
+
+    private void btnkerucutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnkerucutActionPerformed
+        // TODO add your handling code here:
+         new kerucut().setVisible(true);
+    }//GEN-LAST:event_btnkerucutActionPerformed
+
+    private void btnkubusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnkubusActionPerformed
+        // TODO add your handling code here:
+         new kubus().setVisible(true);
+    }//GEN-LAST:event_btnkubusActionPerformed
+
+    private void btnprismaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnprismaActionPerformed
+        // TODO add your handling code here:
+         new prisma().setVisible(true);
+    }//GEN-LAST:event_btnprismaActionPerformed
+
+    private void btntabungActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btntabungActionPerformed
+        // TODO add your handling code here:
+         new tabung().setVisible(true);
+    }//GEN-LAST:event_btntabungActionPerformed
+
+    private void btnjajargenjangActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnjajargenjangActionPerformed
+        // TODO add your handling code here:
+         new jajargemjang().setVisible(true);
+    }//GEN-LAST:event_btnjajargenjangActionPerformed
+
+    private void btnbelahketupatActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnbelahketupatActionPerformed
+        // TODO add your handling code here:
+         new belahketupat().setVisible(true);
+    }//GEN-LAST:event_btnbelahketupatActionPerformed
 
     /**
      * @param args the command line arguments
@@ -172,9 +282,15 @@ public class home extends javax.swing.JFrame {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnback;
+    private javax.swing.JButton btnbelahketupat;
     private javax.swing.JButton btnbulat;
+    private javax.swing.JButton btnjajargenjang;
+    private javax.swing.JButton btnkerucut;
     private javax.swing.JButton btnkotak;
+    private javax.swing.JButton btnkubus;
+    private javax.swing.JButton btnprisma;
     private javax.swing.JButton btnsegitiga;
+    private javax.swing.JButton btntabung;
     private javax.swing.JLabel jLabel1;
     // End of variables declaration//GEN-END:variables
 

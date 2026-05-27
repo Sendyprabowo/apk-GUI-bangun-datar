@@ -53,8 +53,8 @@ public class Segitiga1 extends javax.swing.JFrame {
 
         jPanel1.setBorder(javax.swing.BorderFactory.createTitledBorder("output"));
 
+        tluas.setFont(new java.awt.Font("Times New Roman", 3, 14)); // NOI18N
         tluas.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        tluas.setBorder(javax.swing.BorderFactory.createBevelBorder(javax.swing.border.BevelBorder.RAISED));
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
